@@ -1,3 +1,3 @@
 * [[Rest API]]
- *  [[/search/keyword]]
+ *  [[/search/keyword|REST-API:--Search-keyword]]
  *  [[/search/image]]
