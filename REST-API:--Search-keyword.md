@@ -10,11 +10,15 @@ API格式:
 
  * 内部 API
 
-  /[ctx]/[version]/search/keyword
+  /[ctx]/[version]/keyword
+
+  例子：http://localhost:8080/search/v1/keyword 或 http://localhost:8080/0010/v1/keyword
 
  * 外部API
 
-/[version]/[ctx]/search/keyword
+ /[version]/[ctx]/keyword
+
+ 例子：http://api.r-model.org/v1/search/keyword 或 http://api.r-model.org/v1/0010/keyword
 
 
 | Tables        | Are           | Cool  |
