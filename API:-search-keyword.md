@@ -6,7 +6,13 @@
 
 版本(version) : v1
 
-Rest API:
+Rest API: 
+内部 API
+/[ctx]/[version]/search/keyword
+
+外部API
+/[version]/[ctx]/search/keyword
+
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
