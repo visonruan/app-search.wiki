@@ -1,12 +1,12 @@
-###  关键字常规搜索
-
+### 1. 关键字常规搜索
 该Api支持使用关键字的简单搜索，可以通过一些特定的通配匹配符进行查询。
 
-### API格式定义
+### 2. API格式定义
+版本(version) : **v1**
 
-版本(version) : v1
+模块名(模块编号) : **search(0010)**
 
-Rest API: 
+API格式: 
 内部 API
 /[ctx]/[version]/search/keyword
 
