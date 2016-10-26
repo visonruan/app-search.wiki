@@ -7,10 +7,13 @@
 模块名(模块编号) : **search(0010)**
 
 API格式: 
-内部 API
-/[ctx]/[version]/search/keyword
 
-外部API
+ * 内部 API
+
+  /[ctx]/[version]/search/keyword
+
+ * 外部API
+
 /[version]/[ctx]/search/keyword
 
 
